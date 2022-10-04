@@ -43,9 +43,9 @@ You should check support or not the script your template (hardware in the templa
 ```
 
 ### Debugging
-You can use the same script with *-s -S -no-kvm* flags for debugging:
+You can use the same script with *-s -S -machine accel=tcg* flags for debugging:
 ```
-$ sudo ./scripts/qemu/auto_qemu -s -S -no-kvm
+$ sudo ./scripts/qemu/auto_qemu -s -S -machine accel=tcg
 ```
 After running that QEMU waits for a connection from a gdb-client. Run gdb in the other terminal:
 ```
